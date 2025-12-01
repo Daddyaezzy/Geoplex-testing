@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PEMS 2.0 | Geoplex Work OS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              void: 'var(--color-void)',
+              surface: 'var(--color-surface)',
+              border: 'var(--color-border)',
+              primary: 'var(--color-text-primary)',
+              secondary: 'var(--color-text-secondary)',
+              tertiary: 'var(--color-text-tertiary)',
+              hover: 'var(--color-hover)',
+              neon: {
+                green: '#00C875',
+                orange: '#FDAB3D',
+                red: '#E2445C',
+                blue: '#579BFC',
+                purple: '#A25DDC'
+              }
+            },
+            fontFamily: {
+              mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        /* Light Mode Defaults */
+        --color-void: #F3F4F6;
+        --color-surface: #FFFFFF;
+        --color-border: #E5E7EB;
+        
+        --color-text-primary: #111827;   /* Gray 900 */
+        --color-text-secondary: #4B5563; /* Gray 600 */
+        --color-text-tertiary: #9CA3AF;  /* Gray 400 */
+        
+        --color-hover: rgba(0, 0, 0, 0.05);
+      }
+
+      .dark {
+        /* Dark Mode Defaults */
+        --color-void: #111315;
+        --color-surface: #1E2128;
+        --color-border: #2F333D;
+        
+        --color-text-primary: #FFFFFF;
+        --color-text-secondary: #D1D5DB; /* Gray 300 */
+        --color-text-tertiary: #9CA3AF;  /* Gray 400 */
+        
+        --color-hover: rgba(255, 255, 255, 0.05);
+      }
+
+      /* Custom scrollbar for the industrial feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--color-void); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--color-border); 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #579BFC; 
+      }
+      body {
+        background-color: var(--color-void);
+        color: var(--color-text-primary);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
